@@ -85,6 +85,17 @@ export const pathnames = {
     en: '/work/city/[city]',
   },
 
+  // Guías (bloque B de SEO). Contenido para búsquedas informativas; el slug
+  // de cada guía se traduce y vive en `src/config/guides.ts`.
+  '/guides': {
+    es: '/guias',
+    en: '/guides',
+  },
+  '/guides/[slug]': {
+    es: '/guias/[slug]',
+    en: '/guides/[slug]',
+  },
+
   // Textos legales (ADR-33). Públicas y estáticas como el resto de `(public)`:
   // el consentimiento del registro apunta a ellas, así que tienen que poder
   // leerse sin sesión, sin JavaScript y desde el CDN. El documento va como

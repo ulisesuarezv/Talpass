@@ -11,7 +11,8 @@
     "logout": "Sign out",
     "skipToContent": "Skip to content",
     "sectionsLabel": "Sections",
-    "how": "How it works"
+    "how": "How it works",
+    "guides": "Guides"
   },
   "LocaleSwitcher": {
     "label": "Language"
@@ -697,6 +698,24 @@
           "description": "The optional audio consent: what it authorises, how it is played and how to withdraw it with a button."
         }
       }
+    }
+  },
+  "Guides": {
+    "breadcrumb": "Breadcrumb",
+    "backToIndex": "← All guides",
+    "updated": "Figures checked on {date}",
+    "answerLabel": "Short answer",
+    "sectorsTitle": "What each sector pays",
+    "sectorLink": "{sector} in {country}: pay, shifts and language",
+    "faqTitle": "Frequently asked questions",
+    "sourcesTitle": "Sources",
+    "relatedTitle": "Keep reading",
+    "allGuides": "See all guides",
+    "index": {
+      "title": "Guides to working in Germany",
+      "metaTitle": "Guides to working in Germany: pay, housing and paperwork | {brand}",
+      "metaDescription": "Net pay, accommodation, temp agencies, paperwork and how to avoid scams: practical guides to working in Germany with an EU passport.",
+      "intro": "What you need to know before moving to Germany for warehouse, logistics or production work: what you really take home, how accommodation works, which papers you need and how to tell a serious offer from a scam."
     }
   }
 }

@@ -11,7 +11,8 @@
     "logout": "Salir",
     "skipToContent": "Ir al contenido",
     "sectionsLabel": "Secciones",
-    "how": "Cómo funciona"
+    "how": "Cómo funciona",
+    "guides": "Guías"
   },
   "LocaleSwitcher": {
     "label": "Idioma"
@@ -697,6 +698,24 @@
           "description": "El consentimiento opcional del audio: qué autoriza, cómo se reproduce y cómo se retira con un botón."
         }
       }
+    }
+  },
+  "Guides": {
+    "breadcrumb": "Ruta de navegación",
+    "backToIndex": "← Todas las guías",
+    "updated": "Datos revisados el {date}",
+    "answerLabel": "Respuesta corta",
+    "sectorsTitle": "Lo que se paga por sector",
+    "sectorLink": "{sector} en {country}: sueldos, turnos e idioma",
+    "faqTitle": "Preguntas frecuentes",
+    "sourcesTitle": "Fuentes",
+    "relatedTitle": "Sigue leyendo",
+    "allGuides": "Ver todas las guías",
+    "index": {
+      "title": "Guías para trabajar en Alemania",
+      "metaTitle": "Guías para trabajar en Alemania: sueldo, alojamiento y papeles | {brand}",
+      "metaDescription": "Sueldo neto, alojamiento, ETT, papeles y cómo evitar estafas: guías prácticas para trabajar en Alemania con pasaporte de la UE.",
+      "intro": "Lo que necesitas saber antes de irte a trabajar a Alemania en almacén, logística o producción: cuánto se cobra de verdad, qué pasa con el alojamiento, qué papeles hacen falta y cómo distinguir una oferta seria de una estafa."
     }
   }
 }
