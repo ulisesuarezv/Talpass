@@ -702,7 +702,6 @@
   },
   "Guides": {
     "breadcrumb": "Breadcrumb",
-    "backToIndex": "← All guides",
     "updated": "Figures checked on {date}",
     "answerLabel": "Short answer",
     "sectorsTitle": "What each sector pays",
@@ -717,6 +716,7 @@
       "metaDescription": "Net pay, accommodation, temp agencies, paperwork and how to avoid scams: practical guides to working in Germany with an EU passport.",
       "intro": "What you need to know before moving to Germany for warehouse, logistics or production work: what you really take home, how accommodation works, which papers you need and how to tell a serious offer from a scam."
     },
-    "linksTitle": "Before you go: practical guides"
+    "linksTitle": "Before you go: practical guides",
+    "indexShort": "Guides"
   }
 }

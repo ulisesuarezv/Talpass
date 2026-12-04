@@ -702,7 +702,6 @@
   },
   "Guides": {
     "breadcrumb": "Ruta de navegación",
-    "backToIndex": "← Todas las guías",
     "updated": "Datos revisados el {date}",
     "answerLabel": "Respuesta corta",
     "sectorsTitle": "Lo que se paga por sector",
@@ -717,6 +716,7 @@
       "metaDescription": "Sueldo neto, alojamiento, ETT, papeles y cómo evitar estafas: guías prácticas para trabajar en Alemania con pasaporte de la UE.",
       "intro": "Lo que necesitas saber antes de irte a trabajar a Alemania en almacén, logística o producción: cuánto se cobra de verdad, qué pasa con el alojamiento, qué papeles hacen falta y cómo distinguir una oferta seria de una estafa."
     },
-    "linksTitle": "Antes de irte: guías prácticas"
+    "linksTitle": "Antes de irte: guías prácticas",
+    "indexShort": "Guías"
   }
 }

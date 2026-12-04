@@ -15,6 +15,7 @@ import {
   guideHref,
   guideLink,
 } from '@/config/guides';
+import { siteConfig } from '@/config/site';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
 import { getGuide } from '@/lib/guides';
@@ -111,7 +112,7 @@ export default async function GuidePage({
         locale={locale}
         url={absoluteUrl(locale, guideHref(guide))}
         indexUrl={absoluteUrl(locale, '/guides')}
-        indexName={t('index.title')}
+        indexName={t('indexShort')}
         title={body.title}
         description={body.metaDescription}
         updated={body.updated}
@@ -119,10 +120,26 @@ export default async function GuidePage({
       />
 
       <header className="flex flex-col gap-3">
-        <nav aria-label={t('breadcrumb')} className="type-body">
-          <Link href="/guides" className="type-link">
-            {t('backToIndex')}
-          </Link>
+        {/* Miga de pan visible: es la misma que el `BreadcrumbList` del
+            JSON-LD, y Google no acepta el marcado de una miga que no se ve. */}
+        <nav aria-label={t('breadcrumb')} className="type-meta">
+          <ol className="flex min-w-0 items-center gap-1.5 text-muted-foreground">
+            <li className="shrink-0">
+              <Link href="/" className="type-link">
+                {siteConfig.name}
+              </Link>
+            </li>
+            <li aria-hidden="true">›</li>
+            <li className="shrink-0">
+              <Link href="/guides" className="type-link">
+                {t('indexShort')}
+              </Link>
+            </li>
+            <li aria-hidden="true">›</li>
+            <li aria-current="page" className="min-w-0 truncate">
+              {body.title}
+            </li>
+          </ol>
         </nav>
 
         <h1 className="type-h1 text-balance">{body.title}</h1>
