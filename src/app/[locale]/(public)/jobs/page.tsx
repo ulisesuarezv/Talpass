@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
+import { GuideLinks } from '@/components/guides/guide-links';
 import { JobBrowser } from '@/components/jobs/job-browser';
 import { SignupCta } from '@/components/jobs/signup-cta';
 import { AgreementFloor } from '@/components/opportunities/agreement-floor';
@@ -177,6 +178,8 @@ export default async function JobsPage({
       {/* Con vacantes se aplica; sin ellas no hay a dónde aplicar todavía, y
           prometerlo sería mentir en una de las dos situaciones. */}
       <SignupCta variant={jobs.length > 0 ? 'jobs' : 'opportunities'} />
+
+      <GuideLinks locale={locale} />
     </div>
   );
 }
