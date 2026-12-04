@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 
+import { GUIDES, guideHref } from '@/config/guides';
 import { legalHref, LEGAL_DOCUMENTS } from '@/config/legal';
 import { defaultLocale, locales, type Locale } from '@/i18n/routing';
 import { listPublishedJobs } from '@/lib/jobs';
@@ -84,6 +85,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         },
       ),
     ),
+
+    // Guías (bloque B de SEO): contenido para búsquedas informativas.
+    entry('/guides', { priority: 0.7 }),
+    ...GUIDES.map((guide) => entry(guideHref(guide), { priority: 0.7 })),
 
     // Los legales entran, con prioridad baja (ADR-33). No compiten por rastreo
     // con las páginas que captan, pero un Impressum que Google no encuentra no

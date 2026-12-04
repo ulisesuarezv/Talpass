@@ -67,6 +67,11 @@ export async function SiteFooter() {
                 {nav('jobs')}
               </Link>
             </li>
+            <li>
+              <Link href="/guides" className={linkClass}>
+                {nav('guides')}
+              </Link>
+            </li>
           </ul>
         </nav>
 
