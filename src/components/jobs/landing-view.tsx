@@ -1,5 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 
+import { GuideLinks } from '@/components/guides/guide-links';
 import { JobCard } from '@/components/jobs/job-card';
 import { SignupCta } from '@/components/jobs/signup-cta';
 import { MarketProfile } from '@/components/opportunities/market-profile';
@@ -82,6 +83,11 @@ export async function LandingView({
       {/* Con vacantes se aplica; sin ellas no hay a dónde aplicar todavía, y
           prometerlo sería mentir en una de las dos situaciones. */}
       <SignupCta variant={jobs.length > 0 ? 'jobs' : 'opportunities'} />
+
+      <GuideLinks
+        locale={locale}
+        only={['salary', 'with-housing', 'without-german', 'temp-agencies']}
+      />
 
       {siblings.length > 0 ? (
         <>
